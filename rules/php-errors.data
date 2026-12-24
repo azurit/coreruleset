@@ -992,7 +992,7 @@ must be a bz2 stream
 must be a callable, null given
 must be a combination of CLONE_* flags
 must be a cryptographic hashing algorithm if HMAC is requested
-#must be a greater than 0
+must be a greater than 0
 must be a greater than or equal to 0
 must be a list array
 must be a multiple of argument #2 ($word_size)
@@ -1082,7 +1082,7 @@ must be either SQL_FETCH_FIRST or SQL_FETCH_NEXT
 must be either Transliterator::FORWARD or Transliterator::REVERSE
 must be empty or a single character
 must be greater or equal than 0
-must be greater than 0
+#must be greater than 0
 must be greater than 0 for attribute MYSQLI_STMT_ATTR_PREFETCH_ROWS
 # must be greater than 0 for the "
 # must be greater than 0 for the FTP_TIMEOUT_SEC option
