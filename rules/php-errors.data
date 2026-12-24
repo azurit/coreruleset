@@ -992,11 +992,11 @@ must be a bz2 stream
 must be a callable, null given
 must be a combination of CLONE_* flags
 must be a cryptographic hashing algorithm if HMAC is requested
-must be a greater than 0
+#must be a greater than 0
 must be a greater than or equal to 0
 must be a list array
 must be a multiple of argument #2 ($word_size)
-must be a non-empty string
+#must be a non-empty string
 must be a reference to a state
 must be a single character
 must be a two-letter ISO 3166-1 compatible country code
